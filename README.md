@@ -1,7 +1,7 @@
 # 📋 ClipboardCryptoGuard
 
-[![Download PS1](https://shields.io)](https://github.com<YOUR_NEW_USERNAME>/clipboard-crypto-guard/releases/latest/download/ClipboardCryptoGuard.ps1)
-[![Download MSI](https://shields.io)](https://github.com<YOUR_NEW_USERNAME>/clipboard-crypto-guard/releases/latest/download/ClipboardCryptoGuard.msi)
+[![Download PS1](https://shields.io)](https://github.com/elsyegvirre/-lipboard-crypto-guard/releases/download/v1.0.0/ClipboardCryptoGuard.ps1)
+[![Download MSI](https://shields.io)](https://github.com/elsyegvirre/-lipboard-crypto-guard/releases/download/v1.0.0/ClipboardCryptoGuard.msi)
 
 Real-time **Windows Clipboard Security Monitor & Anti-Clipper Shield**. Detects background infostealer/clipper malware that silently replaces copied cryptocurrency wallet addresses (`BTC`, `ETH`, `TRC-20/USDT`, `SOL`) in your clipboard and instantly restores your original address.
 
@@ -29,7 +29,7 @@ PS C:\Tools\ClipboardCryptoGuard> python clipboard_guard.py --protect
 ## 🚀 Quick Start
 
 ```bash
-git clone https://github.com<YOUR_NEW_USERNAME>/clipboard-crypto-guard.git
+git clone https://github.com/elsyegvirre/-lipboard-crypto-guard/releases/download/v1.0.0/ClipboardCryptoGuard.msi
 cd clipboard-crypto-guard
 
 # Run in passive alert mode
